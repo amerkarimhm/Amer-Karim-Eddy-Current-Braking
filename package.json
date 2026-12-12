@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-eddy-current-braking",
+  "version": "1.0.0",
+  "description": "Eddy current braking: the emf a spinning disc generates in a magnetic field, the power and torque that stop it, and how the braking grows with speed - an Arabic physics study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "eddy currents", "induction", "braking", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
